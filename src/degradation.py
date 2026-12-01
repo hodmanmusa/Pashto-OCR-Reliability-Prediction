@@ -131,13 +131,13 @@ DEGRADATION_CONFIG = {
     },
 
     "severe": {
-        "blur": (1.8, 3.5),
-        "noise": (12, 25),
-        "rotation": 10,
-        "shadow": (0.35, 0.60),
-        "resolution": (0.35, 0.60),
-        "compression": (15, 45),
-        "num_operations": 4
+    "blur": (1.2, 2.5),
+    "noise": (8, 18),
+    "rotation": 7,
+    "shadow": (0.25, 0.50),
+    "resolution": (0.50, 0.75),
+    "compression": (30, 60),
+    "num_operations": 4
     }
 }
 
